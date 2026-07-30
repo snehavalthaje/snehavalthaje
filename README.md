@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Sneha V R
 
-**3rd-year Computer Science student | Aspiring Full-Stack & AI/ML Developer**  
+** Computer Science student | Aspiring Full-Stack & AI/ML Developer**  
 
 I love building practical solutions, exploring **AI, web development, and modern tech**, and sharing my learning journey on GitHub.  
 
